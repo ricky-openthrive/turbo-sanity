@@ -57,6 +57,7 @@ export default defineCliConfig({
   },
   studioHost,
   deployment: {
+    appId: 'ffh9f1w0c5jxm2nbse0mhoip',
     autoUpdates: false,
   },
   schemaExtraction: {
